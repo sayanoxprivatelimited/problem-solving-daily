@@ -2,7 +2,7 @@
 
 # 📚 Problem catalog
 
-**21** problems · **21** solved and tested · **6** categories · every solved problem has a runnable CLI and a test suite.
+**22** problems · **22** solved and tested · **6** categories · every solved problem has a runnable CLI and a test suite.
 
 | # | Problem | Category | Level | Concepts | Solution | Status |
 |---|---------|----------|-------|----------|----------|--------|
@@ -27,6 +27,7 @@
 | 19 | [CIDR planner for a VPC](problems/network/02-cidr-planner/problem.md) | `network` | 🟡 medium | IPv4 math, subnets, overlap detection, address aggregation | [code](problems/network/02-cidr-planner/solution/main.py) | ✅ solved |
 | 20 | [Retrying client with a circuit breaker](problems/network/03-retrying-client-with-a-circuit-breaker/problem.md) | `network` | 🔴 hard | retries, jitter, circuit breaker, idempotency | [code](problems/network/03-retrying-client-with-a-circuit-breaker/solution/main.py) | ✅ solved |
 | 21 | [WebSocket frame decoder](problems/network/04-websocket-frame-decoder/problem.md) | `network` | 🔴 hard | RFC 6455, framing, incremental parsing, masking, fragmentation, UTF-8 | [code](problems/network/04-websocket-frame-decoder/solution/main.py) | ✅ solved |
+| 22 | [A reliable transport over a lossy link](problems/network/05-a-reliable-transport-over-a-lossy-link/problem.md) | `network` | 🔴 hard | sliding window, RTO backoff, fast retransmit, congestion control, deterministic simulation | [code](problems/network/05-a-reliable-transport-over-a-lossy-link/solution/main.py) | ✅ solved |
 
 ## Breakdown
 
@@ -37,12 +38,12 @@
 | `cli` | 2 | 2 |
 | `coding` | 3 | 3 |
 | `data` | 5 | 5 |
-| `network` | 4 | 4 |
+| `network` | 5 | 5 |
 
 | Level | Problems |
 |-------|----------|
 | 🟡 medium | 8 |
-| 🔴 hard | 13 |
+| 🔴 hard | 14 |
 
 ## Repository checks
 
