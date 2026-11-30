@@ -7,16 +7,16 @@ export default {
     "branch": "main"
   },
   "stats": {
-    "problems": 21,
-    "solved": 21,
+    "problems": 22,
+    "solved": 22,
     "categories": 6,
-    "tests": 788,
-    "doctests": 242,
-    "solution_lines": 8670,
+    "tests": 856,
+    "doctests": 252,
+    "solution_lines": 9215,
     "levels": {
       "easy": 0,
       "medium": 8,
-      "hard": 13
+      "hard": 14
     }
   },
   "categories": [
@@ -47,8 +47,8 @@ export default {
     },
     {
       "name": "network",
-      "problems": 4,
-      "solved": 4
+      "problems": 5,
+      "solved": 5
     }
   ],
   "problems": [
@@ -635,6 +635,34 @@ export default {
       "path": "problems/network/04-websocket-frame-decoder",
       "brief_url": "https://github.com/sayanoxprivatelimited/problem-solving-daily/blob/main/problems/network/04-websocket-frame-decoder/problem.md",
       "code_url": "https://github.com/sayanoxprivatelimited/problem-solving-daily/blob/main/problems/network/04-websocket-frame-decoder/solution/main.py"
+    },
+    {
+      "index": 22,
+      "slug": "05-a-reliable-transport-over-a-lossy-link",
+      "category": "network",
+      "title": "A reliable transport over a lossy link",
+      "level": "hard",
+      "status": "solved",
+      "concepts": [
+        "sliding window",
+        "RTO backoff",
+        "fast retransmit",
+        "congestion control",
+        "deterministic simulation"
+      ],
+      "summary": "A nightly job copies 40 GB of Parquet files between two regions over a link that loses about 1% of packets. The first version of the tool used a hand-rolled protocol: send a chunk, wait for an ACK, send the next one. It…",
+      "criteria": [
+        "The receiver delivers bytes in order, exactly once, under any combination of loss, duplication, delay and reordering.",
+        "Sequence numbers are per segment; ACKs are cumulative (next expected), never per-packet.",
+        "Out-of-order segments are buffered up to the receiver window and released when the hole fills.",
+        "A segment beyond the receiver window is dropped, not buffered."
+      ],
+      "tests": 68,
+      "doctests": 10,
+      "solution_lines": 545,
+      "path": "problems/network/05-a-reliable-transport-over-a-lossy-link",
+      "brief_url": "https://github.com/sayanoxprivatelimited/problem-solving-daily/blob/main/problems/network/05-a-reliable-transport-over-a-lossy-link/problem.md",
+      "code_url": "https://github.com/sayanoxprivatelimited/problem-solving-daily/blob/main/problems/network/05-a-reliable-transport-over-a-lossy-link/solution/main.py"
     }
   ]
 };
