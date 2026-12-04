@@ -7,16 +7,16 @@ export default {
     "branch": "main"
   },
   "stats": {
-    "problems": 22,
-    "solved": 22,
+    "problems": 23,
+    "solved": 23,
     "categories": 6,
-    "tests": 856,
-    "doctests": 252,
-    "solution_lines": 9215,
+    "tests": 937,
+    "doctests": 265,
+    "solution_lines": 9861,
     "levels": {
       "easy": 0,
       "medium": 8,
-      "hard": 14
+      "hard": 15
     }
   },
   "categories": [
@@ -27,8 +27,8 @@ export default {
     },
     {
       "name": "backend",
-      "problems": 4,
-      "solved": 4
+      "problems": 5,
+      "solved": 5
     },
     {
       "name": "cli",
@@ -249,6 +249,35 @@ export default {
     },
     {
       "index": 8,
+      "slug": "05-a-crash-safe-write-ahead-log-with-torn-tail-recovery",
+      "category": "backend",
+      "title": "A crash-safe write-ahead log with torn-tail recovery",
+      "level": "hard",
+      "status": "solved",
+      "concepts": [
+        "write-ahead log",
+        "CRC32",
+        "torn writes",
+        "crash recovery",
+        "checkpoints",
+        "group commit"
+      ],
+      "summary": "The service wrote a small JSON document per request into an append-only file, then json.dump into the database a minute later. One Tuesday the node was killed mid-write. On restart the loader did what loaders do — for…",
+      "criteria": [
+        "A record is header(13) + payload + crc32(4), little-endian, with the CRC covering the header and the payload.",
+        "Decoding distinguishes torn (bytes ended early) from corrupt (complete, but the CRC does not match).",
+        "scan returns the valid prefix, the byte offset where it stopped, the remaining tail and the reason.",
+        "Scanning a truncated log at every byte offset returns exactly the records that fit — no invented record, no exception."
+      ],
+      "tests": 81,
+      "doctests": 13,
+      "solution_lines": 646,
+      "path": "problems/backend/05-a-crash-safe-write-ahead-log-with-torn-tail-recovery",
+      "brief_url": "https://github.com/sayanoxprivatelimited/problem-solving-daily/blob/main/problems/backend/05-a-crash-safe-write-ahead-log-with-torn-tail-recovery/problem.md",
+      "code_url": "https://github.com/sayanoxprivatelimited/problem-solving-daily/blob/main/problems/backend/05-a-crash-safe-write-ahead-log-with-torn-tail-recovery/solution/main.py"
+    },
+    {
+      "index": 9,
       "slug": "01-file-organizer",
       "category": "cli",
       "title": "File organizer with undo",
@@ -276,7 +305,7 @@ export default {
       "code_url": "https://github.com/sayanoxprivatelimited/problem-solving-daily/blob/main/problems/cli/01-file-organizer/solution/main.py"
     },
     {
-      "index": 9,
+      "index": 10,
       "slug": "02-layered-configuration-resolution",
       "category": "cli",
       "title": "Layered configuration resolution",
@@ -304,7 +333,7 @@ export default {
       "code_url": "https://github.com/sayanoxprivatelimited/problem-solving-daily/blob/main/problems/cli/02-layered-configuration-resolution/solution/main.py"
     },
     {
-      "index": 10,
+      "index": 11,
       "slug": "01-build-order",
       "category": "coding",
       "title": "Build order from package manifests",
@@ -331,7 +360,7 @@ export default {
       "code_url": "https://github.com/sayanoxprivatelimited/problem-solving-daily/blob/main/problems/coding/01-build-order/solution/main.py"
     },
     {
-      "index": 11,
+      "index": 12,
       "slug": "02-unified-diff-and-patch-engine",
       "category": "coding",
       "title": "Unified diff and patch engine",
@@ -359,7 +388,7 @@ export default {
       "code_url": "https://github.com/sayanoxprivatelimited/problem-solving-daily/blob/main/problems/coding/02-unified-diff-and-patch-engine/solution/main.py"
     },
     {
-      "index": 12,
+      "index": 13,
       "slug": "03-a-regex-engine-with-bounded-backtracking",
       "category": "coding",
       "title": "A regex engine with bounded backtracking",
@@ -387,7 +416,7 @@ export default {
       "code_url": "https://github.com/sayanoxprivatelimited/problem-solving-daily/blob/main/problems/coding/03-a-regex-engine-with-bounded-backtracking/solution/main.py"
     },
     {
-      "index": 13,
+      "index": 14,
       "slug": "01-nginx-log-report",
       "category": "data",
       "title": "Nginx access log report",
@@ -414,7 +443,7 @@ export default {
       "code_url": "https://github.com/sayanoxprivatelimited/problem-solving-daily/blob/main/problems/data/01-nginx-log-report/solution/main.py"
     },
     {
-      "index": 14,
+      "index": 15,
       "slug": "02-messy-csv-sales-report",
       "category": "data",
       "title": "Clean a messy sales export",
@@ -442,7 +471,7 @@ export default {
       "code_url": "https://github.com/sayanoxprivatelimited/problem-solving-daily/blob/main/problems/data/02-messy-csv-sales-report/solution/main.py"
     },
     {
-      "index": 15,
+      "index": 16,
       "slug": "03-sessionize-an-out-of-order-event-stream",
       "category": "data",
       "title": "Sessionize an out-of-order event stream",
@@ -469,7 +498,7 @@ export default {
       "code_url": "https://github.com/sayanoxprivatelimited/problem-solving-daily/blob/main/problems/data/03-sessionize-an-out-of-order-event-stream/solution/main.py"
     },
     {
-      "index": 16,
+      "index": 17,
       "slug": "04-streaming-dedupe-of-a-huge-jsonl-file",
       "category": "data",
       "title": "Streaming dedupe of a huge JSONL file",
@@ -497,7 +526,7 @@ export default {
       "code_url": "https://github.com/sayanoxprivatelimited/problem-solving-daily/blob/main/problems/data/04-streaming-dedupe-of-a-huge-jsonl-file/solution/main.py"
     },
     {
-      "index": 17,
+      "index": 18,
       "slug": "05-a-watermark-driven-windowed-aggregator-with-retractions",
       "category": "data",
       "title": "A watermark-driven windowed aggregator with retractions",
@@ -526,7 +555,7 @@ export default {
       "code_url": "https://github.com/sayanoxprivatelimited/problem-solving-daily/blob/main/problems/data/05-a-watermark-driven-windowed-aggregator-with-retractions/solution/main.py"
     },
     {
-      "index": 18,
+      "index": 19,
       "slug": "01-incremental-http-parser",
       "category": "network",
       "title": "Incremental HTTP/1.1 request parser",
@@ -554,7 +583,7 @@ export default {
       "code_url": "https://github.com/sayanoxprivatelimited/problem-solving-daily/blob/main/problems/network/01-incremental-http-parser/solution/main.py"
     },
     {
-      "index": 19,
+      "index": 20,
       "slug": "02-cidr-planner",
       "category": "network",
       "title": "CIDR planner for a VPC",
@@ -581,7 +610,7 @@ export default {
       "code_url": "https://github.com/sayanoxprivatelimited/problem-solving-daily/blob/main/problems/network/02-cidr-planner/solution/main.py"
     },
     {
-      "index": 20,
+      "index": 21,
       "slug": "03-retrying-client-with-a-circuit-breaker",
       "category": "network",
       "title": "Retrying client with a circuit breaker",
@@ -608,7 +637,7 @@ export default {
       "code_url": "https://github.com/sayanoxprivatelimited/problem-solving-daily/blob/main/problems/network/03-retrying-client-with-a-circuit-breaker/solution/main.py"
     },
     {
-      "index": 21,
+      "index": 22,
       "slug": "04-websocket-frame-decoder",
       "category": "network",
       "title": "WebSocket frame decoder",
@@ -637,7 +666,7 @@ export default {
       "code_url": "https://github.com/sayanoxprivatelimited/problem-solving-daily/blob/main/problems/network/04-websocket-frame-decoder/solution/main.py"
     },
     {
-      "index": 22,
+      "index": 23,
       "slug": "05-a-reliable-transport-over-a-lossy-link",
       "category": "network",
       "title": "A reliable transport over a lossy link",
