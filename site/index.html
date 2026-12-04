@@ -5,10 +5,10 @@
     <meta name="viewport" content="width=device-width, initial-scale=1" />
 
     <!-- ------------------------------------------------------------ primary -->
-    <title>Sayanox Problem Solve Daily — 22 hard problems, solved in 3D</title>
+    <title>Sayanox Problem Solve Daily — 23 hard problems, solved in 3D</title>
     <meta
       name="description"
-      content="Sayanox Problem Solve Daily — 22 hard engineering problems: tokenizers, lease locks with fencing tokens, circuit breakers. Each has a brief, Python and 856 tests."
+      content="Sayanox Problem Solve Daily — 23 hard engineering problems: tokenizers, lease locks with fencing tokens, circuit breakers. Each has a brief, Python and 937 tests."
     />
     <meta
       name="keywords"
@@ -43,10 +43,10 @@
     <!-- ------------------------------------------------ Open Graph (shares) -->
     <meta property="og:type" content="website" />
     <meta property="og:site_name" content="Sayanox Problem Solve Daily" />
-    <meta property="og:title" content="Sayanox Problem Solve Daily — 22 hard problems, solved in 3D" />
+    <meta property="og:title" content="Sayanox Problem Solve Daily — 23 hard problems, solved in 3D" />
     <meta
       property="og:description"
-      content="22 hard engineering problems — tokenizers, lease locks with fencing tokens, circuit breakers — each with a written brief, runnable Python, 856 tests and a CLI. Browse them in 3D."
+      content="23 hard engineering problems — tokenizers, lease locks with fencing tokens, circuit breakers — each with a written brief, runnable Python, 937 tests and a CLI. Browse them in 3D."
     />
     <meta property="og:url" content="https://problem-solving-daily.vercel.app/" />
     <meta property="og:locale" content="en_US" />
@@ -56,20 +56,20 @@
     <meta property="og:image:height" content="630" />
     <meta
       property="og:image:alt"
-      content="Sayanox Problem Solve Daily — 22 problems, 6 categories, 856 tests."
+      content="Sayanox Problem Solve Daily — 23 problems, 6 categories, 937 tests."
     />
 
     <!-- ----------------------------------------------------------- Twitter/X -->
     <meta name="twitter:card" content="summary_large_image" />
-    <meta name="twitter:title" content="Sayanox Problem Solve Daily — 22 hard problems, solved in 3D" />
+    <meta name="twitter:title" content="Sayanox Problem Solve Daily — 23 hard problems, solved in 3D" />
     <meta
       name="twitter:description"
-      content="22 hard engineering problems with a brief, runnable Python, 856 tests and a CLI each — browsable in 3D."
+      content="23 hard engineering problems with a brief, runnable Python, 937 tests and a CLI each — browsable in 3D."
     />
     <meta name="twitter:image" content="https://problem-solving-daily.vercel.app/assets/og-cover.jpg" />
     <meta
       name="twitter:image:alt"
-      content="Sayanox Problem Solve Daily — 22 problems, 6 categories, 856 tests."
+      content="Sayanox Problem Solve Daily — 23 problems, 6 categories, 937 tests."
     />
 
     <!-- ------------------------------------- structured data (generated block) -->
@@ -88,7 +88,7 @@
         "Problem Solve Daily",
         "Sayanox"
       ],
-      "description": "Sayanox Problem Solve Daily: 22 hard engineering problems \u2014 tokenizers, leases with fencing tokens, circuit breakers \u2014 each with a brief, runnable Python, 856 tests and a CLI, browsable in 3D.",
+      "description": "Sayanox Problem Solve Daily: 23 hard engineering problems \u2014 tokenizers, leases with fencing tokens, circuit breakers \u2014 each with a brief, runnable Python, 937 tests and a CLI, browsable in 3D.",
       "inLanguage": "en",
       "publisher": {
         "@id": "https://problem-solving-daily.vercel.app/#organization"
@@ -119,7 +119,7 @@
       "@id": "https://problem-solving-daily.vercel.app/#collection",
       "url": "https://problem-solving-daily.vercel.app/",
       "name": "Sayanox Problem Solve Daily \u2014 the catalogue",
-      "description": "A browsable 3D catalogue of 22 engineering problems in AI, Backend, CLI, Coding, Data, Network. Every entry ships a written brief, runnable Python, a test suite and a CLI.",
+      "description": "A browsable 3D catalogue of 23 engineering problems in AI, Backend, CLI, Coding, Data, Network. Every entry ships a written brief, runnable Python, a test suite and a CLI.",
       "isPartOf": {
         "@id": "https://problem-solving-daily.vercel.app/#website"
       },
@@ -140,9 +140,9 @@
     {
       "@type": "ItemList",
       "@id": "https://problem-solving-daily.vercel.app/#catalogue",
-      "name": "Sayanox Problem Solve Daily \u2014 22 engineering problems",
-      "description": "22 problems across 6 categories, backed by 856 tests and 252 doctests.",
-      "numberOfItems": 22,
+      "name": "Sayanox Problem Solve Daily \u2014 23 engineering problems",
+      "description": "23 problems across 6 categories, backed by 937 tests and 265 doctests.",
+      "numberOfItems": 23,
       "itemListOrder": "https://schema.org/ItemListOrderAscending",
       "itemListElement": [
         {
@@ -399,6 +399,43 @@
         {
           "@type": "ListItem",
           "position": 8,
+          "url": "https://problem-solving-daily.vercel.app/?p=05-a-crash-safe-write-ahead-log-with-torn-tail-recovery",
+          "item": {
+            "@type": "LearningResource",
+            "@id": "https://problem-solving-daily.vercel.app/?p=05-a-crash-safe-write-ahead-log-with-torn-tail-recovery#problem",
+            "name": "A crash-safe write-ahead log with torn-tail recovery",
+            "headline": "A crash-safe write-ahead log with torn-tail recovery",
+            "description": "The service wrote a small JSON document per request into an append-only file, then json.dump into the database a minute later. One Tuesday the node was killed mid-write.",
+            "url": "https://problem-solving-daily.vercel.app/?p=05-a-crash-safe-write-ahead-log-with-torn-tail-recovery",
+            "learningResourceType": "coding challenge",
+            "educationalLevel": "hard",
+            "educationalUse": "practice",
+            "isAccessibleForFree": true,
+            "inLanguage": "en",
+            "license": "https://github.com/sayanoxprivatelimited/problem-solving-daily/blob/main/LICENSE",
+            "teaches": [
+              "write-ahead log",
+              "CRC32",
+              "torn writes",
+              "crash recovery",
+              "checkpoints",
+              "group commit"
+            ],
+            "keywords": "write-ahead log, CRC32, torn writes, crash recovery, checkpoints, group commit",
+            "about": "backend",
+            "author": {
+              "@id": "https://problem-solving-daily.vercel.app/#organization"
+            },
+            "isPartOf": {
+              "@id": "https://problem-solving-daily.vercel.app/#collection"
+            },
+            "sameAs": "https://github.com/sayanoxprivatelimited/problem-solving-daily/blob/main/problems/backend/05-a-crash-safe-write-ahead-log-with-torn-tail-recovery/problem.md",
+            "comment": "81 tests, 13 doctests, 646 lines of solution"
+          }
+        },
+        {
+          "@type": "ListItem",
+          "position": 9,
           "url": "https://problem-solving-daily.vercel.app/?p=01-file-organizer",
           "item": {
             "@type": "LearningResource",
@@ -434,7 +471,7 @@
         },
         {
           "@type": "ListItem",
-          "position": 9,
+          "position": 10,
           "url": "https://problem-solving-daily.vercel.app/?p=02-layered-configuration-resolution",
           "item": {
             "@type": "LearningResource",
@@ -470,7 +507,7 @@
         },
         {
           "@type": "ListItem",
-          "position": 10,
+          "position": 11,
           "url": "https://problem-solving-daily.vercel.app/?p=01-build-order",
           "item": {
             "@type": "LearningResource",
@@ -505,7 +542,7 @@
         },
         {
           "@type": "ListItem",
-          "position": 11,
+          "position": 12,
           "url": "https://problem-solving-daily.vercel.app/?p=02-unified-diff-and-patch-engine",
           "item": {
             "@type": "LearningResource",
@@ -541,7 +578,7 @@
         },
         {
           "@type": "ListItem",
-          "position": 12,
+          "position": 13,
           "url": "https://problem-solving-daily.vercel.app/?p=03-a-regex-engine-with-bounded-backtracking",
           "item": {
             "@type": "LearningResource",
@@ -577,7 +614,7 @@
         },
         {
           "@type": "ListItem",
-          "position": 13,
+          "position": 14,
           "url": "https://problem-solving-daily.vercel.app/?p=01-nginx-log-report",
           "item": {
             "@type": "LearningResource",
@@ -612,7 +649,7 @@
         },
         {
           "@type": "ListItem",
-          "position": 14,
+          "position": 15,
           "url": "https://problem-solving-daily.vercel.app/?p=02-messy-csv-sales-report",
           "item": {
             "@type": "LearningResource",
@@ -648,7 +685,7 @@
         },
         {
           "@type": "ListItem",
-          "position": 15,
+          "position": 16,
           "url": "https://problem-solving-daily.vercel.app/?p=03-sessionize-an-out-of-order-event-stream",
           "item": {
             "@type": "LearningResource",
@@ -683,7 +720,7 @@
         },
         {
           "@type": "ListItem",
-          "position": 16,
+          "position": 17,
           "url": "https://problem-solving-daily.vercel.app/?p=04-streaming-dedupe-of-a-huge-jsonl-file",
           "item": {
             "@type": "LearningResource",
@@ -719,7 +756,7 @@
         },
         {
           "@type": "ListItem",
-          "position": 17,
+          "position": 18,
           "url": "https://problem-solving-daily.vercel.app/?p=05-a-watermark-driven-windowed-aggregator-with-retractions",
           "item": {
             "@type": "LearningResource",
@@ -756,7 +793,7 @@
         },
         {
           "@type": "ListItem",
-          "position": 18,
+          "position": 19,
           "url": "https://problem-solving-daily.vercel.app/?p=01-incremental-http-parser",
           "item": {
             "@type": "LearningResource",
@@ -792,7 +829,7 @@
         },
         {
           "@type": "ListItem",
-          "position": 19,
+          "position": 20,
           "url": "https://problem-solving-daily.vercel.app/?p=02-cidr-planner",
           "item": {
             "@type": "LearningResource",
@@ -827,7 +864,7 @@
         },
         {
           "@type": "ListItem",
-          "position": 20,
+          "position": 21,
           "url": "https://problem-solving-daily.vercel.app/?p=03-retrying-client-with-a-circuit-breaker",
           "item": {
             "@type": "LearningResource",
@@ -862,7 +899,7 @@
         },
         {
           "@type": "ListItem",
-          "position": 21,
+          "position": 22,
           "url": "https://problem-solving-daily.vercel.app/?p=04-websocket-frame-decoder",
           "item": {
             "@type": "LearningResource",
@@ -899,7 +936,7 @@
         },
         {
           "@type": "ListItem",
-          "position": 22,
+          "position": 23,
           "url": "https://problem-solving-daily.vercel.app/?p=05-a-reliable-transport-over-a-lossy-link",
           "item": {
             "@type": "LearningResource",
@@ -997,7 +1034,7 @@
           <p class="hero__tagline">Practice that looks like the work you actually do</p>
           <p class="lede">
             Dirty CSVs, a tokenizer that must not lose a whitespace, an HTTP parser fed
-            one byte at a time, a lease that must survive a stop-the-world pause. 22
+            one byte at a time, a lease that must survive a stop-the-world pause. 23
             hard engineering problems — every one with a written brief, runnable Python,
             a test suite and a CLI.
           </p>
@@ -1036,7 +1073,7 @@
         <div class="section__head">
           <div>
             <p class="eyebrow">scene 02 · catalogue galaxy</p>
-            <h2 id="catalog-title">22 problems, 6 categories</h2>
+            <h2 id="catalog-title">23 problems, 6 categories</h2>
             <p class="section__lede">
               Each node is a problem. Drag to orbit, hover to preview, click to jump to
               its card. Filter a category to dim the rest of the galaxy.
@@ -1124,7 +1161,7 @@
               </div>
             </li>
           </ol>
-          <pre class="snippet"><code>python scripts/run_tests.py        <span class="c"># 856 tests, 252 doctests</span>
+          <pre class="snippet"><code>python scripts/run_tests.py        <span class="c"># 937 tests, 265 doctests</span>
 python scripts/build_catalog.py    <span class="c"># rebuild this page's data</span>
 python scripts/new_problem.py ai "Eval harness" --level hard</code></pre>
         </div>
@@ -1152,13 +1189,13 @@ python scripts/new_problem.py ai "Eval harness" --level hard</code></pre>
         </p>
         <div class="share__links" id="share-links">
           <a class="share__link" data-share-net="x"
-            href="https://twitter.com/intent/tweet?url=https%3A%2F%2Fproblem-solving-daily.vercel.app%2F&amp;text=Sayanox%20Problem%20Solve%20Daily%20%E2%80%94%2022%20hard%20engineering%20problems%2C%20solved%20in%203D"
+            href="https://twitter.com/intent/tweet?url=https%3A%2F%2Fproblem-solving-daily.vercel.app%2F&amp;text=Sayanox%20Problem%20Solve%20Daily%20%E2%80%94%2023%20hard%20engineering%20problems%2C%20solved%20in%203D"
             target="_blank" rel="noreferrer">X</a>
           <a class="share__link" data-share-net="linkedin"
             href="https://www.linkedin.com/sharing/share-offsite/?url=https%3A%2F%2Fproblem-solving-daily.vercel.app%2F"
             target="_blank" rel="noreferrer">LinkedIn</a>
           <a class="share__link" data-share-net="whatsapp"
-            href="https://wa.me/?text=Sayanox%20Problem%20Solve%20Daily%20%E2%80%94%2022%20hard%20engineering%20problems%2C%20solved%20in%203D%20https%3A%2F%2Fproblem-solving-daily.vercel.app%2F"
+            href="https://wa.me/?text=Sayanox%20Problem%20Solve%20Daily%20%E2%80%94%2023%20hard%20engineering%20problems%2C%20solved%20in%203D%20https%3A%2F%2Fproblem-solving-daily.vercel.app%2F"
             target="_blank" rel="noreferrer">WhatsApp</a>
           <a class="share__link" data-share-net="telegram"
             href="https://t.me/share/url?url=https%3A%2F%2Fproblem-solving-daily.vercel.app%2F&amp;text=Sayanox%20Problem%20Solve%20Daily"
